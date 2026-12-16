@@ -1,8 +1,8 @@
 # Vista
 
-Vista is a responsive React and TypeScript web UI for browsing and searching a personal media catalog on desktop and mobile.
+Vista is a responsive web UI for browsing and searching a personal media catalog on desktop and mobile.
 
-> **Status:** design and documentation only. The application has not been scaffolded and no runtime behavior has been validated.
+> **Status:** design and documentation only. The application has not been scaffolded, its framework and implementation language have not been selected, and no runtime behavior has been validated.
 
 ## Planned scope
 

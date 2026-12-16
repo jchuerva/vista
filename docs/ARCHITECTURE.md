@@ -52,7 +52,7 @@ The exact relationship model is an API question and must not be reconstructed fr
 
 ## Client constraints
 
-- Use TypeScript models for API responses and reject invalid data at the boundary.
+- Use typed models for API responses and reject invalid data at the boundary.
 - Keep requests bounded and paginate or lazy-load large collections.
 - Render on desktop and mobile and provide keyboard-accessible controls.
 - Never request direct database or filesystem access.
